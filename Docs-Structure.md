@@ -21,7 +21,7 @@ A quick walkthrough to demonstrate some of the main features, mostly the content
 - **Proxy Configuration**
   - Ignore domains
   - TCP proxy
-  - Proxy autnentication
+  - Proxy authentication
   - Streaming Contents
   - SOCKS proxy
 - **SSL Configuration**  
