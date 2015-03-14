@@ -10,6 +10,12 @@ A quick walkthrough to demonstrate some of the main features, mostly the content
   "Modes of Operation" combined with "Features/Reverse Proxy" and "Features/Upstream proxy mode".
 - **Installing Certificates**  
   Recommend the web app and ditch the tutorials for Firefox etc. They are hard to keep up to date and don't provide any value over the web app.
+- **Tutorials**  
+  Ideally, we'd have use-case oriented tutorials:
+  - Debug an API
+  - Inspect my smartphone
+  - Pentesting
+  Make sure to link to these from the quickstart.
 
 -----------
 - **Using mitmproxy**
@@ -38,12 +44,7 @@ Config files, the configuration directory structure, where the CA lives
 
 -----------
 
-- **Tutorials**  
-  Ideally, we'd have use-case oriented tutorials:
-  - Debug an API
-  - Inspect my smartphone
-  - Pentesting
-  Make sure to link to these from the quickstart.
+
 - **How mitmproxy works**  
 - **Development**  
   - Architecture
