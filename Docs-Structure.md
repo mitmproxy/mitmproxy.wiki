@@ -1,5 +1,7 @@
 - **Installation**  
 Something similar to https://cryptography.io/en/latest/installation/, recommend binaries where applicable.
+- **Installing Certificates**
+  Recommend the web app and ditch the tutorials for Firefox etc. They are hard to keep up to date and don't provide any value over the web app.
 - **Getting Started**  
 A quick walkthrough to demonstrate some of the main features, mostly the content of Tools/mitmproxy/Example and Tools/mitmdump/Examples.
   - mitmproxy (or mitmweb)
@@ -8,7 +10,6 @@ A quick walkthrough to demonstrate some of the main features, mostly the content
   "Modes of Operation" combined with "Features/Reverse Proxy" and "Features/Upstream proxy mode"
 - **Using mitmproxy**
   - Anticache
-  - Installing Certificates
   - Replacements
     - Header Replacements
   - Client-side replay
@@ -23,6 +24,8 @@ A quick walkthrough to demonstrate some of the main features, mostly the content
   - SOCKS proxy
 - **SSL Configuration**  
   Maybe just a single page detailing all ssl options.
+  - Custom CA (from Installing Certificates/Overview)
+  - Custom Cert (from Installing Certificates/Overview)
 - **Scripting mitmproxy**  
   - Inline Scripts
   - libmproxy
