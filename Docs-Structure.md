@@ -26,7 +26,8 @@ A quick walkthrough to demonstrate some of the main features, mostly the content
 - **Scripting mitmproxy**  
   - Inline Scripts
   - libmproxy
-- **Tutorials**  
+- **Tutorials**
+- **How mitmproxy works**  
 - **Development**  
   - Architecture
   - Dev Docs
