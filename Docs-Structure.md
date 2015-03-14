@@ -1,6 +1,6 @@
 - **Installation**  
 Something similar to https://cryptography.io/en/latest/installation/, recommend binaries where applicable.
-- **Installing Certificates**
+- **Installing Certificates**  
   Recommend the web app and ditch the tutorials for Firefox etc. They are hard to keep up to date and don't provide any value over the web app.
 - **Getting Started**  
 A quick walkthrough to demonstrate some of the main features, mostly the content of Tools/mitmproxy/Example and Tools/mitmdump/Examples.
