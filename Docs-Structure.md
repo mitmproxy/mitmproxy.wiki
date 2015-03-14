@@ -1,4 +1,4 @@
-- **Introduction**
+- **Introduction**   
 Introduce the project, the tools, how they differ and what they do.
 - **Installation**  
 Something similar to https://cryptography.io/en/latest/installation/, recommend binaries where applicable.
@@ -26,7 +26,7 @@ A quick walkthrough to demonstrate some of the main features, mostly the content
   - Server-side replay
   - Sticky Cookies
   - Filter Syntax
-- **Configuration**
+- **Configuration**   
 Config files, the configuration directory structure, where the CA lives
 - **Proxy Options**
   - Ignore domains
