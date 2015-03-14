@@ -34,7 +34,12 @@ A quick walkthrough to demonstrate some of the main features, mostly the content
 
 -----------
 
-- **Tutorials**
+- **Tutorials**  
+  Ideally, we'd have use-case oriented tutorials:
+  - Debug an API
+  - Inspect my smartphone
+  - Pentesting
+  Make sure to link to these from the quickstart.
 - **How mitmproxy works**  
 - **Development**  
   - Architecture
