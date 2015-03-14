@@ -20,13 +20,15 @@ A quick walkthrough to demonstrate some of the main features, mostly the content
   - Server-side replay
   - Sticky Cookies
   - Filter Syntax
-- **Proxy Configuration**
+- **Configuration**
+Config files, the configuration directory structure, where the CA lives
+- **Proxy Options**
   - Ignore domains
   - TCP proxy
   - Proxy authentication
   - Streaming Contents
   - SOCKS proxy
-- **SSL Configuration**  
+- **SSL Options**  
   Maybe just a single page detailing all ssl options.
   - Custom CA (from Installing Certificates/Overview)
   - Custom Cert (from Installing Certificates/Overview)
